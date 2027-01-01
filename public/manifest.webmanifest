@@ -1,0 +1,16 @@
+{
+  "name": "LAST CAR DOWN",
+  "short_name": "Last Car Down",
+  "description": "A first-person horror game in a freight lift. Let people in. Shut the door on anything that isn't human.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

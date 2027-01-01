@@ -1,0 +1,9 @@
+// screenshots + console errors through the real GPU: node tools/dev/shot.mjs out.png "query" [w] [h] ...
+import { chromium } from 'playwright-core';
+const jobs = []; const a = process.argv.slice(2); const W = +(process.env.W ?? 1600), H = +(process.env.H ?? 900); for (let i = 0; i < a.length; i += 2) jobs.push([a[i], a[i + 1]]);
+const b = await chromium.launch({ executablePath: '/Applications/Google Chrome 2.app/Contents/MacOS/Google Chrome', headless: true, args: ['--headless=new', '--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist', '--mute-audio'] });
+await Promise.all(jobs.map(async ([out, q]) => {
+  const p = await b.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 }); const log = []; p.on('console', (m) => { if (['error', 'warning', 'info'].includes(m.type())) log.push(m.type() + ': ' + m.text().slice(0, 900)); }); p.on('pageerror', (e) => log.push('PAGEERROR ' + e.message.slice(0, 600))); p.on('requestfailed', (r) => log.push('REQFAIL ' + r.url()));
+  await p.addInitScript(() => localStorage.setItem('last-car-down.settings.v1', JSON.stringify({ warned: true }))); await p.goto('http://localhost:5410/?' + q); try { await p.waitForFunction(() => { if (document.getElementById('boot')?.textContent === 'FAILED TO LOAD') throw new Error('page failed to load'); return document.documentElement.dataset.ready === '1'; }, null, { timeout: 45000 }); await p.waitForTimeout(1100); const d = await p.evaluate(() => { const g = window.__lcd.world; g.draw(1/60); return { calls: g.gl.info.render.calls, tris: g.gl.info.render.triangles, url: g.gl.domElement.toDataURL('image/png') }; }); (await import('node:fs')).writeFileSync(out, Buffer.from(d.url.split(',')[1], 'base64')); console.log(out, d.calls, 'calls', d.tris, 'tris'); } catch (e) { console.log(out, 'TIMEOUT', e.message.slice(0, 200)); }
+  console.log([...new Set(log)].slice(0, 8).join('\n')); await p.close(); }));
+await b.close();

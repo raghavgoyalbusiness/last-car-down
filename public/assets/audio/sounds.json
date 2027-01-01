@@ -1,0 +1,532 @@
+{
+"sounds": {
+"hum": {
+"d": 8.24,
+"loop": [
+0.12,
+8.0
+]
+},
+"buzz": {
+"d": 4.24,
+"loop": [
+0.12,
+4.0
+]
+},
+"crackle": {
+"d": 0.45
+},
+"groan0": {
+"d": 2.953
+},
+"groan1": {
+"d": 3.369
+},
+"groan2": {
+"d": 3.574
+},
+"ding": {
+"d": 2.8
+},
+"door_open": {
+"d": 1.729
+},
+"door_close": {
+"d": 1.849
+},
+"press": {
+"d": 0.495
+},
+"clunk": {
+"d": 0.314
+},
+"pound0": {
+"d": 0.611
+},
+"pound1": {
+"d": 0.147
+},
+"pound2": {
+"d": 0.699
+},
+"thud0": {
+"d": 3.4
+},
+"thud1": {
+"d": 3.4
+},
+"thud2": {
+"d": 3.4
+},
+"breaker": {
+"d": 1.3
+},
+"room_residential": {
+"d": 12.24,
+"loop": [
+0.12,
+12.0
+]
+},
+"room_laundry": {
+"d": 12.24,
+"loop": [
+0.12,
+12.0
+]
+},
+"room_flooded": {
+"d": 12.24,
+"loop": [
+0.12,
+12.0
+]
+},
+"room_burned": {
+"d": 12.24,
+"loop": [
+0.12,
+12.0
+]
+},
+"lobby": {
+"d": 13.24,
+"loop": [
+0.12,
+13.0
+]
+},
+"drone": {
+"d": 9.24,
+"loop": [
+0.12,
+9.0
+]
+},
+"breath0": {
+"d": 10.24,
+"loop": [
+0.12,
+10.0
+]
+},
+"breath1": {
+"d": 10.24,
+"loop": [
+0.12,
+10.0
+]
+},
+"breath2": {
+"d": 10.24,
+"loop": [
+0.12,
+10.0
+]
+},
+"breath3": {
+"d": 10.24,
+"loop": [
+0.12,
+10.0
+]
+},
+"step_lino0": {
+"d": 0.106
+},
+"step_lino1": {
+"d": 0.108
+},
+"step_lino2": {
+"d": 0.113
+},
+"step_lino3": {
+"d": 0.11
+},
+"step_lino4": {
+"d": 0.114
+},
+"step_rubber0": {
+"d": 0.145
+},
+"step_rubber1": {
+"d": 0.145
+},
+"step_rubber2": {
+"d": 0.145
+},
+"step_rubber3": {
+"d": 0.145
+},
+"step_rubber4": {
+"d": 0.145
+},
+"step_ash0": {
+"d": 0.374
+},
+"step_ash1": {
+"d": 0.374
+},
+"step_ash2": {
+"d": 0.374
+},
+"step_ash3": {
+"d": 0.374
+},
+"step_ash4": {
+"d": 0.374
+},
+"step_water0": {
+"d": 0.5
+},
+"step_water1": {
+"d": 0.5
+},
+"step_water2": {
+"d": 0.5
+},
+"step_water3": {
+"d": 0.5
+},
+"step_water4": {
+"d": 0.5
+},
+"growl0": {
+"d": 3.2
+},
+"growl1": {
+"d": 3.2
+},
+"clicks": {
+"d": 1.3
+},
+"shriek": {
+"d": 1.4
+},
+"sting": {
+"d": 3.2
+},
+"v_Male_Adult_03_walk0": {
+"d": 1.977,
+"text": "Wait. Please, wait for me."
+},
+"v_Male_Adult_03_walk1": {
+"d": 2.02,
+"text": "Hold the door. I'm coming."
+},
+"v_Male_Adult_03_run0": {
+"d": 1.615,
+"text": "Hold it! Hold the door!"
+},
+"v_Male_Adult_03_thanks0": {
+"d": 1.849,
+"text": "Thank you. Oh, thank you."
+},
+"v_Male_Adult_03_left0": {
+"d": 2.169,
+"text": "No. No, no, no. Open it! Please!"
+},
+"v_Male_Adult_20_walk0": {
+"d": 2.425,
+"text": "Hold the door. I'm coming."
+},
+"v_Male_Adult_20_walk1": {
+"d": 2.959,
+"text": "Is somebody in there? Please don't go."
+},
+"v_Male_Adult_20_run0": {
+"d": 1.977,
+"text": "Don't close it! Don't close it!"
+},
+"v_Male_Adult_20_thanks0": {
+"d": 2.511,
+"text": "Thank you. Oh, thank you."
+},
+"v_Male_Adult_20_left0": {
+"d": 2.617,
+"text": "No. No, no, no. Open it! Please!"
+},
+"v_Male_Adult_07_walk0": {
+"d": 2.404,
+"text": "Is somebody in there? Please don't go."
+},
+"v_Male_Adult_07_walk1": {
+"d": 2.127,
+"text": "Please. I've been down here for hours."
+},
+"v_Male_Adult_07_run0": {
+"d": 1.231,
+"text": "Hold it! Hold the door!"
+},
+"v_Male_Adult_07_thanks0": {
+"d": 1.551,
+"text": "Thank you. Oh, thank you."
+},
+"v_Male_Adult_07_left0": {
+"d": 1.828,
+"text": "No. No, no, no. Open it! Please!"
+},
+"v_Male_Adult_12_walk0": {
+"d": 2.425,
+"text": "Please. I've been down here for hours."
+},
+"v_Male_Adult_12_walk1": {
+"d": 1.956,
+"text": "Wait. Please, wait for me."
+},
+"v_Male_Adult_12_run0": {
+"d": 1.7,
+"text": "Don't close it! Don't close it!"
+},
+"v_Male_Adult_12_thanks0": {
+"d": 1.807,
+"text": "Thank you. Oh, thank you."
+},
+"v_Male_Adult_12_left0": {
+"d": 2.063,
+"text": "No. No, no, no. Open it! Please!"
+},
+"v_Male_Adult_14_walk0": {
+"d": 2.191,
+"text": "Wait. Please, wait for me."
+},
+"v_Male_Adult_14_walk1": {
+"d": 2.148,
+"text": "Hold the door. I'm coming."
+},
+"v_Male_Adult_14_run0": {
+"d": 1.529,
+"text": "Hold it! Hold the door!"
+},
+"v_Male_Adult_14_thanks0": {
+"d": 2.084,
+"text": "Thank you. Oh, thank you."
+},
+"v_Male_Adult_14_left0": {
+"d": 2.575,
+"text": "No. No, no, no. Open it! Please!"
+},
+"v_Female_Adult_09_walk0": {
+"d": 1.743,
+"text": "Hold the door. I'm coming."
+},
+"v_Female_Adult_09_walk1": {
+"d": 2.425,
+"text": "Is somebody in there? Please don't go."
+},
+"v_Female_Adult_09_run0": {
+"d": 1.657,
+"text": "Don't close it! Don't close it!"
+},
+"v_Female_Adult_09_thanks0": {
+"d": 1.636,
+"text": "Thank you. Oh, thank you."
+},
+"v_Female_Adult_09_left0": {
+"d": 1.913,
+"text": "No. No, no, no. Open it! Please!"
+},
+"v_Female_Adult_01_walk0": {
+"d": 2.511,
+"text": "Is somebody in there? Please don't go."
+},
+"v_Female_Adult_01_walk1": {
+"d": 2.532,
+"text": "Please. I've been down here for hours."
+},
+"v_Female_Adult_01_run0": {
+"d": 1.401,
+"text": "Hold it! Hold the door!"
+},
+"v_Female_Adult_01_thanks0": {
+"d": 1.849,
+"text": "Thank you. Oh, thank you."
+},
+"v_Female_Adult_01_left0": {
+"d": 2.063,
+"text": "No. No, no, no. Open it! Please!"
+},
+"v_Medical_Female_01_walk0": {
+"d": 2.148,
+"text": "Please. I've been down here for hours."
+},
+"v_Medical_Female_01_walk1": {
+"d": 1.807,
+"text": "Wait. Please, wait for me."
+},
+"v_Medical_Female_01_run0": {
+"d": 1.679,
+"text": "Don't close it! Don't close it!"
+},
+"v_Medical_Female_01_thanks0": {
+"d": 1.721,
+"text": "Thank you. Oh, thank you."
+},
+"v_Medical_Female_01_left0": {
+"d": 1.977,
+"text": "No. No, no, no. Open it! Please!"
+},
+"v_Female_Adult_04_walk0": {
+"d": 1.935,
+"text": "Wait. Please, wait for me."
+},
+"v_Female_Adult_04_walk1": {
+"d": 1.849,
+"text": "Hold the door. I'm coming."
+},
+"v_Female_Adult_04_run0": {
+"d": 1.465,
+"text": "Hold it! Hold the door!"
+},
+"v_Female_Adult_04_thanks0": {
+"d": 1.764,
+"text": "Thank you. Oh, thank you."
+},
+"v_Female_Adult_04_left0": {
+"d": 2.084,
+"text": "No. No, no, no. Open it! Please!"
+},
+"whisper": {
+"d": 1.929,
+"text": "Thank you for waiting."
+}
+},
+"voices": {
+"Male_Adult_03": {
+"walk": [
+"v_Male_Adult_03_walk0",
+"v_Male_Adult_03_walk1"
+],
+"run": [
+"v_Male_Adult_03_run0"
+],
+"thanks": [
+"v_Male_Adult_03_thanks0"
+],
+"left": [
+"v_Male_Adult_03_left0"
+]
+},
+"Male_Adult_20": {
+"walk": [
+"v_Male_Adult_20_walk0",
+"v_Male_Adult_20_walk1"
+],
+"run": [
+"v_Male_Adult_20_run0"
+],
+"thanks": [
+"v_Male_Adult_20_thanks0"
+],
+"left": [
+"v_Male_Adult_20_left0"
+]
+},
+"Male_Adult_07": {
+"walk": [
+"v_Male_Adult_07_walk0",
+"v_Male_Adult_07_walk1"
+],
+"run": [
+"v_Male_Adult_07_run0"
+],
+"thanks": [
+"v_Male_Adult_07_thanks0"
+],
+"left": [
+"v_Male_Adult_07_left0"
+]
+},
+"Male_Adult_12": {
+"walk": [
+"v_Male_Adult_12_walk0",
+"v_Male_Adult_12_walk1"
+],
+"run": [
+"v_Male_Adult_12_run0"
+],
+"thanks": [
+"v_Male_Adult_12_thanks0"
+],
+"left": [
+"v_Male_Adult_12_left0"
+]
+},
+"Male_Adult_14": {
+"walk": [
+"v_Male_Adult_14_walk0",
+"v_Male_Adult_14_walk1"
+],
+"run": [
+"v_Male_Adult_14_run0"
+],
+"thanks": [
+"v_Male_Adult_14_thanks0"
+],
+"left": [
+"v_Male_Adult_14_left0"
+]
+},
+"Female_Adult_09": {
+"walk": [
+"v_Female_Adult_09_walk0",
+"v_Female_Adult_09_walk1"
+],
+"run": [
+"v_Female_Adult_09_run0"
+],
+"thanks": [
+"v_Female_Adult_09_thanks0"
+],
+"left": [
+"v_Female_Adult_09_left0"
+]
+},
+"Female_Adult_01": {
+"walk": [
+"v_Female_Adult_01_walk0",
+"v_Female_Adult_01_walk1"
+],
+"run": [
+"v_Female_Adult_01_run0"
+],
+"thanks": [
+"v_Female_Adult_01_thanks0"
+],
+"left": [
+"v_Female_Adult_01_left0"
+]
+},
+"Medical_Female_01": {
+"walk": [
+"v_Medical_Female_01_walk0",
+"v_Medical_Female_01_walk1"
+],
+"run": [
+"v_Medical_Female_01_run0"
+],
+"thanks": [
+"v_Medical_Female_01_thanks0"
+],
+"left": [
+"v_Medical_Female_01_left0"
+]
+},
+"Female_Adult_04": {
+"walk": [
+"v_Female_Adult_04_walk0",
+"v_Female_Adult_04_walk1"
+],
+"run": [
+"v_Female_Adult_04_run0"
+],
+"thanks": [
+"v_Female_Adult_04_thanks0"
+],
+"left": [
+"v_Female_Adult_04_left0"
+]
+}
+}
+}

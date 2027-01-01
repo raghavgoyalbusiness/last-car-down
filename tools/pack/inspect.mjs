@@ -1,0 +1,10 @@
+// what a .glb spends its bytes on: node tools/pack/inspect.mjs file.glb
+import { NodeIO } from '@gltf-transform/core'; import { ALL_EXTENSIONS } from '@gltf-transform/extensions'; import { MeshoptDecoder } from 'meshoptimizer';
+await MeshoptDecoder.ready;
+const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({ 'meshopt.decoder': MeshoptDecoder }), doc = await io.read(process.argv[2]), r = doc.getRoot();
+const tex = r.listTextures().map((t) => [t.getName() || t.getURI(), t.getMimeType(), t.getSize()?.join('x'), (t.getImage()?.byteLength ?? 0)]);
+let geo = 0, morph = 0, tris = 0; const per = [];
+for (const m of r.listMeshes()) { let b = 0; for (const p of m.listPrimitives()) { for (const a of p.listAttributes()) b += a.getArray().byteLength; const i = p.getIndices(); if (i) { b += i.getArray().byteLength; tris += i.getCount() / 3; } for (const t of p.listTargets()) for (const a of t.listAttributes()) morph += a.getArray().byteLength; } geo += b; per.push([m.getName(), b]); }
+const anim = r.listAnimations().reduce((s, a) => s + a.listSamplers().reduce((q, x) => q + (x.getInput()?.getArray().byteLength ?? 0) + (x.getOutput()?.getArray().byteLength ?? 0), 0), 0);
+console.log(process.argv[2].split('/').pop(), `geometry ${(geo / 1e6).toFixed(2)} MB (${Math.round(tris / 1000)}k tris) · morphs ${(morph / 1e6).toFixed(2)} MB · textures ${(tex.reduce((s, t) => s + t[3], 0) / 1e6).toFixed(2)} MB (${tex.length}) · anims ${(anim / 1e6).toFixed(2)} MB · meshes ${per.length} · materials ${r.listMaterials().map((m) => m.getName()).join('/').slice(0, 80)} · nodes ${r.listNodes().length} · skins ${r.listSkins().length} · morph targets ${r.listMeshes().reduce((s, m) => s + (m.listPrimitives()[0]?.listTargets().length ?? 0), 0)} · anims ${r.listAnimations().length} · extensions ${doc.getRoot().listExtensionsUsed().map((e) => e.extensionName).join(',')}`);
+if (process.env.V) { per.sort((a, b) => b[1] - a[1]).slice(0, 12).forEach((x) => console.log('  ', x[0], (x[1] / 1e6).toFixed(2))); tex.forEach((t) => console.log('  tex', ...t)); }

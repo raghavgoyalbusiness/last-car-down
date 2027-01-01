@@ -1,0 +1,19 @@
+# dependencies and build output
+node_modules/
+dist/
+.deploy/
+.vercel/
+
+# the Python tool environment (rebuild it: see README, "Rebuilding the assets")
+tools/.venv/
+__pycache__/
+*.pyc
+
+# asset sources: downloads (Rocketbox, Poly Haven, ambientCG, the speech model), light bakes and the pack masters.
+# About 2 GB, all fetched or rebuilt by the tools. The shipped assets in public/ are in the repository, so a clone builds and runs
+assets-src/
+
+# local and system files
+.env*
+.DS_Store
+*.log
